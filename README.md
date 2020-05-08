@@ -1,5 +1,4 @@
 # Events team plan part 2
-
 Option 1 was chosen in the original doc [( Aternos discord - events plan )](https://docs.google.com/document/d/1ZbTT8oVUCmDbPQZ0l8pI-fllV9Y6nNUrBIZLVBYm7QM/edit?usp=drivesdk)
 
 A new plan has been made here to indicate what are the plans now
@@ -22,6 +21,9 @@ This has been discussed, and preferations go out to a new category with 3 channe
 This is optional. Optional roles which could be created are:
 - A role which can be assigned to normal users if they want to be pinged when a new event get’s announced which can be assigned through command, or simply pressing a reaction.
 - optionally a role to indicate who manages/leads the events team.
+
+## Repository information
+this Repository is to stay up-to-date with events that are scheduled to get hosted, are in the process of being hosted, or were finished. This is mainly seen in the projects that were made.
 
 
 
