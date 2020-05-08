@@ -25,6 +25,14 @@ This is optional. Optional roles which could be created are:
 ## Repository information
 This Repository is to stay up-to-date with events that are scheduled to get hosted, are in the process of being hosted, or were finished. This is mainly seen in the projects that were made.
 
+## Projects
+There are several Projects:
+- One related to the events itself, scheduled, ongoing and finished events. 
+- One related to other type of stuff, like announcements that are not actually for an event itself.
+
+They both should be up-to-date and anyone is free to add new cards to them.
+
+
 
 
 
