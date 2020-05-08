@@ -1,6 +1,6 @@
 # Events team plan part 2
 
-Option 1 was chosen in the original doc ( Aternos discord - events plan )
+Option 1 was chosen in the original doc [( Aternos discord - events plan )](https://docs.google.com/document/d/1ZbTT8oVUCmDbPQZ0l8pI-fllV9Y6nNUrBIZLVBYm7QM/edit?usp=drivesdk)
 
 A new plan has been made here to indicate what are the plans now
 
