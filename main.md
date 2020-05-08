@@ -1,25 +1,27 @@
-Events team plan part 2
+# Events team plan part 2
 
 Option 1 was chosen in the original doc ( Aternos discord - events plan )
+
 A new plan has been made here to indicate what are the plans now
 
-Events team;
-Events team will, therefore be the moderator team. This is subject to change when the team decides the discord is ready for more involvement within the events team. 
+## Events team;
+The events team is the moderator team. This is subject to change when the team decides the discord is ready for more involvement within the events team. 
 
-Events team manager;
+## Events team manager;
 The manager of the events team, will be making, and maintaining the guidelines. Will keep the agenda up-to-date, make announcements occasionally that regard the events team or events. 
 The events team manager has already been chosen by the team, this will be Bluewy. 
 
-Channels;
+## Channels;
 This has been discussed, and preferations go out to a new category with 3 channels.
-Announcements channel where events will be announced.
-A new chat, so the events can be discussed there, questions can be asked, and more
-A submissions channel, so any events that require submissions can have the submissions placed in there.
-Possibly a voice channel for event’s like karaoke, movie nights and such.
+- Announcements channel where events will be announced.
+- A new chat, so the events can be discussed there, questions can be asked, and more
+- A submissions channel, so any events that require submissions can have the submissions placed in there.
+- Possibly a voice channel for event’s like karaoke, movie nights and such.
 
-Roles;
+## Roles;
 This is optional. Optional roles which could be created are:
-A role which can be assigned to normal users if they want to be pinged when a new event get’s announced ( can be assigned through command, or simply pressing a reaction ). And optionally a role to indicate who manages/leads the events team.
+- A role which can be assigned to normal users if they want to be pinged when a new event get’s announced which can be assigned through command, or simply pressing a reaction.
+- optionally a role to indicate who manages/leads the events team.
 
 
 
