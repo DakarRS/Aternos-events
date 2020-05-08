@@ -23,7 +23,7 @@ This is optional. Optional roles which could be created are:
 - optionally a role to indicate who manages/leads the events team.
 
 ## Repository information
-this Repository is to stay up-to-date with events that are scheduled to get hosted, are in the process of being hosted, or were finished. This is mainly seen in the projects that were made.
+This Repository is to stay up-to-date with events that are scheduled to get hosted, are in the process of being hosted, or were finished. This is mainly seen in the projects that were made.
 
 
 
