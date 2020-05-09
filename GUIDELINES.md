@@ -1,0 +1,3 @@
+# Event guidelines
+## under progress...
+The full guidelines will be placed here later on.
