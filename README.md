@@ -8,7 +8,7 @@ The events team is the moderator team. This is subject to change when the team d
 
 ## Events team manager
 The manager of the events team, will be making, and maintaining the guidelines. Will keep the agenda up-to-date, make announcements occasionally that regard the events team or events. 
-The events team manager has already been chosen by the team, this will be Bluewy. 
+The events team manager has already been chosen by the team, this will be Bluewy (joshua). 
 
 ## Channels
 This has been discussed, and preferations go out to a new category with 3 channels.
