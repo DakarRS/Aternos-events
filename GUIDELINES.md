@@ -20,7 +20,7 @@ With every event, you are asked to provide a certain bit of information which is
 
 #### Regarding all events:
 - what type of event it is*
-- a set of selfmade rules regarding the event
+- a set of selfmade rules regarding the event*
 - any collaborators in the event
 - any timestamps ( anything inbetween and when it ends )* 
 
