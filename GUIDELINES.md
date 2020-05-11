@@ -1,6 +1,5 @@
 # Event guidelines
-## Work in progress
-### MAKE SURE YOUR EVENT FOLLOWS THESE GUIDLINES BEFORE POSTING THEM. 
+## MAKE SURE YOUR EVENT FOLLOWS THESE GUIDLINES BEFORE POSTING THEM. 
 
 #### General rules
 Any event hosted is required to follow the current, standard rules in the discord server.
