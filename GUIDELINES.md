@@ -17,3 +17,23 @@ With events where users are required to submit something (poems, drawings, image
 Voice channels in the Aternos discord are known to include loud people, varying from people who use annoying voice changers, to earrapers, to people who break the standard rules. The voice channel used is your responsibility when hosting a vc Event. However, you can always ask help from other moderators if they are available. When hosting this type of event, you should ensure no people do annoying stuff which is interruptive, or annoying. If needed, you can voicekick a user, and mute them for the remainder of the event. 
 
 #### Providing information ( soon... )
+With every event, you are asked to provide a certain bit of information which is listed down here. Information which is mandatory to be added will be indicated with use of ```*```. Information which is not mandatory does not require being included in events, however it is recommended that you do include that information.
+
+#### Regarding all events:
+- what type of event it is*
+- a set of selfmade rules regarding the event
+- any collaborators in the event
+- any timestamps ( anything inbetween and when it ends )* 
+
+### Information regarding particular event types
+
+#### regarding submission events
+- a set of selfmade rules*
+- to which moderators submissions can be sent (The event host can not exclude himself/herself from this)
+- What submissions should include (only if required to include something)*
+
+#### Regarding vc events
+- a set of selfmade rules*
+- Requirements for this event (Does it require talking, singing, being silent etc.)*
+
+##### More regarding particular events might be added soon, Suggestions or feedback regarding these guidelines is accepted. If something seems to be missing, please contact Bluewy on discord, make an issue or a pull request.
