@@ -19,6 +19,13 @@ With every event, you are asked to provide a certain bit of information which is
 - Requirements for this event (Does it require voice channel? Submissions? Games? etc.)*
 - Collaborator?
 
+#### Regarding all events:
+- what type of event it is*
+- a set of selfmade rules regarding the event*
+- any collaborators in the event
+- any timestamps ( anything inbetween and when it ends )* 
+
+
 Any question should be asked to BluewyHybridhoosk#2923
 
 
