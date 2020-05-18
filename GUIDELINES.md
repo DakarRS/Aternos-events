@@ -35,6 +35,6 @@ With every event, you are asked to provide a certain bit of information which is
 - a set of selfmade rules*
 - Requirements for this event (Does it require talking, singing, being silent etc.)*
 
-## NOTE THAT ANY EVENT REQUIRES CAREFUL PLANNING, SETTING UP, HOSTING AND MODERATING.
+### NOTE THAT ANY EVENT REQUIRES CAREFUL PLANNING, SETTING UP, HOSTING AND MODERATING.
 
 ##### More regarding particular events might be added soon, Suggestions or feedback regarding these guidelines is accepted. If something seems to be missing, it is preferred that you contact Bluewy on discord, make an issue or make a pull request. 
